@@ -1,0 +1,37 @@
+body{
+    margin: fit-content;
+}
+.HD{font-size: 250PX; 
+    color: lightslategray;
+    text-align: center;
+    text-shadow: 8px 8px  white;
+}
+.button{
+    font-size: 130px;
+    display: block;
+    margin: auto;
+    padding: 30px 37px;
+    font-weight: bold;
+    border-color: none;
+}
+.SP{
+    border-bottom: 12PX solid white;
+}
+#toplogo{
+padding-bottom: autopx;
+padding-top: 15px;
+margin:auto;
+display: block;
+width: 20%;
+}
+.MC{
+    background-image: url(gif.webp);
+    background-size: cover;
+    padding-bottom: 700px;
+    margin: 0;
+}
+h3{
+    font-size: 150px;
+    text-align: center;
+    margin:0;
+}
